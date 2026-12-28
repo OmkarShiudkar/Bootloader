@@ -1,6 +1,6 @@
 # Dual-Slot Bootloader for STM32F429ZI
 
-A bootloader for the STM32F429ZI (Arm Cortex-M4F, 2 MB flash, 256 KB RAM), written from scratch in C.
+A bootloader for the STM32F429ZI (Arm Cortex-M4F, 2 MB flash, 256 KB RAM) on a NUCLEO-F429ZI board, written from scratch in C.
 It starts an application, updates it over UART, checks each image with a CRC, and keeps two
 application slots so it can roll back to the last good image if an update fails.
 
