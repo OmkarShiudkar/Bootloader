@@ -1,0 +1,27 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+*.elf
+*.map
+*.list
+*.bin
+*.hex
+
+# Eclipse workspace data (in case this folder is used as the workspace)
+.metadata/
+RemoteSystemsTempFiles/
+
+# Python (host tools)
+__pycache__/
+*.pyc
+.venv/
+
+# Editors and OS
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
